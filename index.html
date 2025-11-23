@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign Up Form</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- styles -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-light">
+  <main class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-8 col-lg-6">
+        <div class="card shadow-sm">
+          <div class="card-body p-4">
+            <h2 class="card-title mb-3">Create an account</h2>
+            <p class="text-muted small">Please fill in the form to create your account.</p>
+
+            <form class="row g-3 needs-validation" novalidate id="signupForm" autocomplete="off">
+
+              <div class="col-12">
+                <label for="fullName" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="fullName" required minlength="2" placeholder="Enter the full name">
+                <div class="invalid-feedback">Please enter your full name (at least 2 characters).</div>
+              </div>
+
+              <div class="col-12">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="email" required placeholder="name@example.com">
+                <div class="invalid-feedback">Please provide a valid email.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="password" class="form-label">Password</label>
+                <input type="password" class="form-control" id="password" required minlength="8" aria-describedby="passwordHelp">
+                <div id="passwordHelp" class="form-text small">At least 8 characters, include letters and numbers.</div>
+                <div class="invalid-feedback">Password must be at least 8 characters.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="confirmPassword" class="form-label">Confirm Password</label>
+                <input type="password" class="form-control" id="confirmPassword" required>
+                <div class="invalid-feedback" id="confirmFeedback">Passwords do not match.</div>
+              </div>
+              <div class="col-12 d-grid">
+                <button class="btn btn-primary" type="submit" id="submitBtn">Sign Up</button>
+              </div>
+
+              <div class="col-12">
+                <div id="formAlert" class="alert d-none mt-3" role="alert"></div>
+              </div>
+
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+   <!-- Validation JS -->
+  <script src="js/validation.js"></script>
+</body>
+</html>
